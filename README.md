@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6366F1,100:06B6D4&height=230&section=header&text=Ayush%20Verma&fontSize=66&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Integrations%20%7C%20MERN%20%26%20PERN&descSize=20&descAlignY=60&animation=fadeIn" alt="Ayush Verma banner" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=760&lines=I+build+AI-powered+products+end+to+end;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;MERN+%2B+PERN+%7C+REST+APIs+%7C+Durable+Workflows;20%2B+apps+shipped+and+deployed+live;Open+to+Full-Stack+Developer+roles" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=780&lines=I+build+AI-powered+products+end+to+end;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;MERN+%2B+PERN+%7C+REST+APIs+%7C+Durable+Workflows;20%2B+apps+shipped+with+live+demos;Open+to+Full-Stack+Developer+roles" alt="Typing animation" />
 </a>
 
 <br/>
@@ -12,7 +12,7 @@
 ![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20WORK-Full--Stack%20Developer-22C55E?style=for-the-badge)
 ![Location](https://img.shields.io/badge/%F0%9F%93%8D%20Ajmer%2C%20Rajasthan%2C%20India-0F172A?style=for-the-badge)
 ![Experience](https://img.shields.io/badge/Experience-1%2B%20Year%20Internships-6366F1?style=for-the-badge)
-![Projects](https://img.shields.io/badge/Projects-20%2B%20Deployed-F59E0B?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Live%20Demos-20%2B-F59E0B?style=for-the-badge)
 
 <br/>
 
@@ -24,15 +24,41 @@
 
 <br/><br/>
 
-**[About](#-about-me) · [AI Projects](#-ai-integrated-projects) · [Latest Builds](#-latest-builds-pern--postgresql) · [All Projects](#-more-full-stack-projects) · [Tech Stack](#-tech-stack) · [Learning](#-currently-learning) · [Experience](#-professional-experience) · [Contact](#-lets-work-together)**
+**[Snapshot](#-recruiter-snapshot) · [About](#-about-me) · [AI Projects](#-ai-integrated-projects) · [Latest Builds](#-latest-builds-pern--postgresql) · [All Projects](#-more-full-stack-projects) · [Tech Stack](#-tech-stack) · [Learning](#-currently-learning) · [Experience](#-professional-experience) · [Contact](#-lets-work-together)**
 
 </div>
 
 ---
 
+## ⚡ Recruiter Snapshot
+
+> **30-second read.** Everything you need to decide whether we should talk.
+
+<div align="center">
+
+| | |
+| :-- | :-- |
+| 🎯 **Role** | Full-Stack Developer (also open to Frontend and AI-integration roles) |
+| 🧠 **Core stack** | React · Next.js · Node.js · Express · TypeScript · MongoDB · PostgreSQL (Prisma) |
+| 🤖 **Specialty** | LLM integrations: structured output, retries and fallbacks, multi-provider pipelines, workflow automation |
+| 💼 **Experience** | 1+ year of internships (MERN Stack Developer, Web Development) |
+| 🚀 **Proof of work** | 20+ projects with live demos, 50 public repositories, detailed READMEs |
+| 🎓 **Education** | MCA (Jaipur National University) · BCA (S.S. Jain Subodh College) |
+| 📍 **Location** | Ajmer, Rajasthan, India |
+| 📫 **Fastest way to reach me** | [ayve012@gmail.com](mailto:ayve012@gmail.com) or [LinkedIn](https://linkedin.com/in/ayush-verma-2b8223329) |
+
+</div>
+
+**Short on time? Start with these three:**
+[🤖 SiteSpark (AI website builder)](https://github.com/Ayush-verma25/SiteSpark-AI-Website-Builder-App) ·
+[📣 PostPilot (crash-safe AI scheduler)](https://github.com/Ayush-verma25/PostPilot-Social-Media-Automation-Platform-App) ·
+[🏬 Orbivo (multi-tenant e-commerce)](https://github.com/Ayush-verma25/Orbivo-E-Commerce-Platform-App)
+
+---
+
 ## 👋 About Me
 
-I'm a **Full-Stack Developer** who ships complete products: database schema, secure APIs, polished React interfaces and **AI-powered features**, then deploys them live. I have **1+ year of internship experience** and **20+ deployed applications** built with **React, Next.js, Node.js, Express, MongoDB, PostgreSQL and TypeScript**.
+I'm a **Full-Stack Developer** who ships complete products: database schema, secure APIs, polished React interfaces and **AI-powered features**, then deploys them live. I have **1+ year of internship experience** and **20+ applications with live demos**, built with **React, Next.js, Node.js, Express, MongoDB, PostgreSQL and TypeScript**.
 
 I like owning a feature from **design → implementation → testing → deployment → performance tuning**, and I'm especially drawn to **AI integrations and workflow automation** that make real products smarter.
 
@@ -44,13 +70,13 @@ I like owning a feature from **design → implementation → testing → deploym
 📫 Reach me      →  ayve012@gmail.com  |  linkedin.com/in/ayush-verma-2b8223329
 ```
 
-### ⚡ At a Glance
+### 📈 At a Glance
 
 <div align="center">
 
-| 📦 Public Repos | 🚀 Live Apps | 🤖 AI-Integrated | 🧩 Stacks | 💼 Experience |
+| 📦 Public Repos | 🚀 Live Demos | 🤖 AI-Integrated | 🧩 Stacks | 💼 Experience |
 | :-: | :-: | :-: | :-: | :-: |
-| **50+** | **20+** | **5** | **MERN · PERN · Next.js · Angular · Vue · React Native** | **2 internships** |
+| **50** | **20+** | **5** | **MERN · PERN · Next.js · Angular · Vue · React Native** | **2 internships** |
 
 </div>
 
@@ -117,6 +143,38 @@ I like owning a feature from **design → implementation → testing → deploym
   </tr>
 </table>
 
+<details>
+<summary><b>🔬 Under the hood: how the AI pipelines work (click to expand)</b></summary>
+<br/>
+
+**SiteSpark: prompt → live website**
+
+```mermaid
+flowchart LR
+    A[User prompt] --> B[Stage 1: file plan]
+    B --> C[Stage 2: parallel file generation]
+    C --> D{Zod validation}
+    D -- invalid --> C
+    D -- valid --> E[Sandpack live preview]
+    E --> F[Chat revision]
+    F --> G[Targeted create / update / delete patches]
+    G --> E
+```
+
+**PostPilot: crash-safe publishing**
+
+```mermaid
+flowchart LR
+    A[Compose + AI caption] --> B[(Scheduled post in MongoDB)]
+    B --> C[Worker atomically claims post]
+    C --> D[Publish with idempotency key]
+    D --> E[X / LinkedIn / Facebook / Instagram]
+    E --> F[Reconciliation job verifies state]
+    F -. recovers lost or stuck posts .-> C
+```
+
+</details>
+
 ---
 
 ## 🆕 Latest Builds: PERN + PostgreSQL
@@ -127,9 +185,9 @@ I like owning a feature from **design → implementation → testing → deploym
 | :-- | :-- | :-- | :-: |
 | 🚗 **Autovia** <br/> *MERN · Nov 2026* | Car-rental marketplace: customers search real-time availability and book; owners list cars and manage reservations | MongoDB **transaction + reservation-version claim + date-overlap check** to prevent double bookings; owner revenue dashboard | [Live](https://autovia-car-rental-booking-app-mern-five.vercel.app) · [Code](https://github.com/Ayush-verma25/Autovia_Car_Rental_Booking_App_MERN) |
 | ☁️ **Stashly** <br/> *PERN · Nov 2026* | Google-Drive-style cloud storage: nested folders, previews, trash with restore, public share links, per-user quotas | **Transactional quota enforcement** with row locks, staged uploads with a self-healing cleanup worker, S3 signed URLs, GIN-indexed folder tree | [Live](https://stashly-cloud-storage-app-pern-zqsj.vercel.app) · [Code](https://github.com/Ayush-verma25/Stashly_Cloud_Storage_App_PERN) |
-| 🛍️ **Bazaario** <br/> *PERN · Nov 2026* | Social media marketplace app on the PERN stack | Full-stack PostgreSQL build | [Code](https://github.com/Ayush-verma25/Bazaario_Social_Media_Marketplace_App_PERN) |
 | 📋 **Planvio** <br/> *PERN · Nov 2026* | Multi-workspace project management: tasks, comments, calendar, live analytics | **Event-driven Clerk to Postgres sync** with Inngest, durable reminder workflows, Prisma 7 + Neon, role-based permissions | [Live](https://project-management-app-pern.vercel.app) · [Code](https://github.com/Ayush-verma25/Planvio_Project_Management_App_PERN) |
 | 🏬 **Orbivo** <br/> *PERN + TypeScript · Oct 2026* | Multi-tenant e-commerce: anyone launches a branded store with its own catalog, orders and theme; **AI product photography** (generative recolor, background removal) | **Race-free checkout** (conditional stock decrement in one transaction), server-authoritative pricing, tenant isolation, SSRF-safe image pipeline | [Live](https://orbivo-e-commerce-platform-frontend.onrender.com) · [Code](https://github.com/Ayush-verma25/Orbivo-E-Commerce-Platform-App) |
+| 🛍️ **Bazaario** <br/> *PERN · In progress* | Social media marketplace app on the PERN stack | Full-stack PostgreSQL build | Coming soon |
 
 ---
 
@@ -145,8 +203,10 @@ I like owning a feature from **design → implementation → testing → deploym
 | 🎬 **QuickShow** | Movie ticket booking (MERN) | Showtimes, seat selection, Stripe Checkout | [Live](https://quickshow-movie-app-mern-client.vercel.app/) · [Code](https://github.com/Ayush-verma25/QuickShow-Movie-App-MERN) |
 | 🏨 **QuickStay** | Hotel booking (MERN) | Live room availability, online payment, owner portal for listing rooms | [Live](https://quick-stay-hotel-booking-app-io73.vercel.app/) · [Code](https://github.com/Ayush-verma25/QuickStay-Hotel-Booking-App) |
 | 🥬 **GreenCart** | Grocery e-commerce (MERN) | Cart, Cash on Delivery or Stripe, dedicated seller dashboard | [Live](https://green-cart-mern-client.vercel.app/) · [Code](https://github.com/Ayush-verma25/Green-Cart-MERN) |
+| 👗 **E-Commerce Shopping Site** | Clothing marketplace (MERN + Vite) | Buyers shop clothing; sellers upload and sell their own products | [Code](https://github.com/Ayush-verma25/E-Commerce-Shopping-Site-using-MERN) |
 | 💼 **JobPortal** | Hiring platform (MERN) | Students search and apply; recruiters register companies, post jobs, accept or reject applicants | [Live](https://jobportal-app-mern-client.vercel.app/) · [Code](https://github.com/Ayush-verma25/JobPortal-App-MERN) |
 | 🍔 **Zomo** | Food delivery (MERN) | Zomato-inspired ordering flow | [Live](https://zomo-food-delivery-app-mern-frontend.onrender.com) · [Code](https://github.com/Ayush-verma25/Zomo-Food-Delivery-App-MERN) |
+| ✍️ **Next.js Blog App** | Blogging (Next.js 14) | Write and publish daily blog posts | [Code](https://github.com/Ayush-verma25/Nextjs-Blog-App) |
 
 ### 🌐 Beyond MERN: Range Across Frameworks
 
@@ -157,6 +217,22 @@ I like owning a feature from **design → implementation → testing → deploym
 | 🪙 **Crypto Tracker**: top-10 coins, refreshed every 3 minutes | Full-stack JavaScript | [Live](https://full-stack-crypto-tracker-app.vercel.app) · [Code](https://github.com/Ayush-verma25/Full-Stack-Crypto-Tracker-App) |
 | ⏰ **Job Scheduler**: run tasks at a set time or on repeat | Node.js backend | [Code](https://github.com/Ayush-verma25/job-scheduler-using-NodeJS) |
 | 📱 **Delivero**: food delivery mobile app | React Native · Expo | [Code](https://github.com/Ayush-verma25/Delivero-Food-Delivery-App-Using-Expo-React-Native) |
+
+<details>
+<summary><b>🧪 Earlier practice builds and UI clones (click to expand)</b></summary>
+<br/>
+
+Where I sharpened my fundamentals before moving to full products:
+
+| Area | Repositories |
+| :-- | :-- |
+| **Next.js** | [Airbnb clone](https://github.com/Ayush-verma25/Airbnb-clone-using-NEXTJS) · [Hulu 2.0 (Tailwind)](https://github.com/Ayush-verma25/Hulu-2.0-NextJs-TailwindCss) · [Landing page](https://github.com/Ayush-verma25/Lnading-page--Assignment-NextJS) |
+| **React UI clones** | [Netflix](https://github.com/Ayush-verma25/Netflix-Clone-2-ReactJs) · [Slack](https://github.com/Ayush-verma25/Slack-Clone-2.0-ReactJs) · [Snapchat](https://github.com/Ayush-verma25/SnapChat-Clone-ReactJS) · [Spotify](https://github.com/Ayush-verma25/Sportify-Clone-using--React-js) · [WhatsApp](https://github.com/Ayush-verma25/Whatsapp-2-clone) |
+| **React apps** | [Weather forecast](https://github.com/Ayush-verma25/Weather-Forcast-App-Using-ReactJS) · [Travel site](https://github.com/Ayush-verma25/Travel-Site-Using-React) · [Music player UI](https://github.com/Ayush-verma25/music-player-ui-react) · [Jewellery store](https://github.com/Ayush-verma25/Jewellery-app-assignment) |
+| **React Native** | [Todo with Firebase](https://github.com/Ayush-verma25/React-native-Todo-List-using-Firebase-NoSQL) · [Todo with MongoDB](https://github.com/Ayush-verma25/React-native-Todolist-using-MongoDB) · [Expo Todo](https://github.com/Ayush-verma25/Simple-expo-Todo-App-using--React-Native) |
+| **HTML / CSS / JS** | [Tour and travel site](https://github.com/Ayush-verma25/Tour-Travel-Website-using-html-css-js) · [Restaurant site](https://github.com/Ayush-verma25/Restaurent-website-theam-using-html-css-js) · [QR code generator](https://github.com/Ayush-verma25/QR-Code-Generator-using-Javascript) · [To-do list](https://github.com/Ayush-verma25/To-DO-List-using-Javascript) |
+
+</details>
 
 <div align="center">
 
