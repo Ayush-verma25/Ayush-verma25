@@ -1,11 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6366F1,100:06B6D4&height=230&section=header&text=Ayush%20Verma&fontSize=66&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Integrations%20%7C%20MERN%20%26%20PERN&descSize=20&descAlignY=60&animation=fadeIn" alt="Ayush Verma banner" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=780&lines=I+build+AI-powered+products+end+to+end;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript;MERN+%2B+PERN+%7C+REST+APIs+%7C+Durable+Workflows;20%2B+apps+shipped+with+live+demos;Open+to+Full-Stack+Developer+roles" alt="Typing animation" />
-</a>
+<img src="./assets/banner.svg" alt=" Ayush Verma - Full-Stack Developer, AI Integrations, MERN and PERN" width="100%"/>
 
 <br/>
 
@@ -58,7 +54,7 @@
 
 ## 👋 About Me
 
-I'm a **Full-Stack Developer** who ships complete products: database schema, secure APIs, polished React interfaces and **AI-powered features**, then deploys them live. I have **1+ year of internship experience** and **20+ applications with live demos**, built with **React, Next.js, Node.js, Express, MongoDB, PostgreSQL and TypeScript**.
+I'm a **Full-Stack Developer** who ships complete products: database schema, secure APIs, polished React interfaces, and **AI-powered features**, then deploys them live. I have **1+ year of internship experience** and **20+ applications with live demos**, built with **React, Next.js, Node.js, Express, MongoDB, PostgreSQL, and TypeScript**.
 
 I like owning a feature from **design → implementation → testing → deployment → performance tuning**, and I'm especially drawn to **AI integrations and workflow automation** that make real products smarter.
 
@@ -90,7 +86,7 @@ I like owning a feature from **design → implementation → testing → deploym
   <tr>
     <td width="50%" valign="top">
       <h3>✨ Vertexa: Full-Stack AI SaaS</h3>
-      <p>An AI productivity suite with <b>six tools</b> behind one dashboard: article writer, blog-title generator, image generator, background remover, object remover and an ATS-aware <b>resume reviewer</b>.</p>
+      <p>An AI productivity suite with <b>six tools</b> behind one dashboard: article writer, blog-title generator, image generator, background remover, object remover, and an ATS-aware <b>resume reviewer</b>.</p>
       <ul>
         <li><b>Multi-provider AI orchestration</b>: Google Gemini (via the OpenAI SDK), ClipDrop and Cloudinary Generative AI</li>
         <li><b>Subscription billing</b> with Clerk; Free vs Premium limits enforced <b>on the server</b></li>
@@ -102,7 +98,7 @@ I like owning a feature from **design → implementation → testing → deploym
     </td>
     <td width="50%" valign="top">
       <h3>🪄 SiteSpark: AI Website Builder</h3>
-      <p>Describe a website in plain English; an AI agent plans it, writes the React code and previews it live. Refine it by chatting, edit code by hand, publish a link or export a ZIP.</p>
+      <p>Describe a website in plain English; an AI agent plans it, writes the React code, and previews it live. Refine it by chatting, edit code by hand, publish a link or export a ZIP.</p>
       <ul>
         <li><b>Two-phase AI pipeline</b>: file plan → parallel file generation with retries</li>
         <li><b>Zod-validated structured output</b> from the LLM</li>
@@ -117,7 +113,7 @@ I like owning a feature from **design → implementation → testing → deploym
   <tr>
     <td width="50%" valign="top">
       <h3>📣 PostPilot: Social Media Automation</h3>
-      <p>One dashboard to write, AI-generate, schedule and publish posts to <b>X/Twitter, LinkedIn, Facebook and Instagram</b>.</p>
+      <p>One dashboard to write, AI-generate, schedule, and publish posts to <b>X/Twitter, LinkedIn, Facebook, and Instagram</b>.</p>
       <ul>
         <li><b>Crash-safe scheduler</b>: atomic post claims, idempotency keys and reconciliation, so posts are never published twice or silently lost</li>
         <li><b>Gemini</b> captions with retry, backoff and model fallback; <b>Leonardo AI</b> images on Cloudinary</li>
@@ -129,7 +125,7 @@ I like owning a feature from **design → implementation → testing → deploym
     </td>
     <td width="50%" valign="top">
       <h3>📄 ResumeNova: AI Resume Builder</h3>
-      <p>Create, polish, import, share and print professional resumes with a little help from AI.</p>
+      <p>Create, polish, import, share, and print professional resumes with a little help from AI.</p>
       <ul>
         <li>Live preview, <b>4 templates</b>, <b>8 accent colors</b>, public share links, print-ready PDF export</li>
         <li><b>LLM-powered</b> enhancement of summaries and job descriptions</li>
@@ -252,7 +248,7 @@ Where I sharpened my fundamentals before moving to full products:
 | ⏱️ | **Background work done right**: node-cron, Inngest durable workflows, cleanup workers, reminder and escalation flows |
 | 💳 | **Payments and auth**: Stripe, Razorpay, Clerk (auth, webhooks, billing) |
 | 🧪 | **Quality habits**: Vitest, Node test runner with in-memory MongoDB, Postman, GitHub Actions CI/CD |
-| 📚 | **Clear documentation**: detailed READMEs with architecture, API reference, data model and setup for my projects |
+| 📚 | **Clear documentation**: detailed READMEs with architecture, API reference, data model, and setup for my projects |
 
 ```mermaid
 flowchart LR
@@ -270,65 +266,80 @@ flowchart LR
 
 <div align="center">
 
-**Frontend**
+<h3>🎨 Frontend</h3>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<p align="center">
+  <img src="./assets/stack/react.svg" width="112" alt="React" />
+  <img src="./assets/stack/nextjs.svg" width="112" alt="Next.js" />
+  <img src="./assets/stack/typescript.svg" width="112" alt="TypeScript" />
+  <img src="./assets/stack/javascript.svg" width="112" alt="JavaScript" />
+  <img src="./assets/stack/tailwind.svg" width="112" alt="Tailwind CSS" />
+  <img src="./assets/stack/redux.svg" width="112" alt="Redux Toolkit" />
+  <img src="./assets/stack/vite.svg" width="112" alt="Vite" />
+  <img src="./assets/stack/html5.svg" width="112" alt="HTML5" />
+  <img src="./assets/stack/css3.svg" width="112" alt="CSS3" />
+  <img src="./assets/stack/mui.svg" width="112" alt="Material UI" />
+  <img src="./assets/stack/angular.svg" width="112" alt="Angular" />
+  <img src="./assets/stack/vue.svg" width="112" alt="Vue.js" />
+</p>
 
-**Backend & APIs**
+<h3>⚙️ Backend & APIs</h3>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+<p align="center">
+  <img src="./assets/stack/nodejs.svg" width="112" alt="Node.js" />
+  <img src="./assets/stack/express.svg" width="112" alt="Express.js" />
+  <img src="./assets/stack/socketio.svg" width="112" alt="Socket.io" />
+  <img src="./assets/stack/jwt.svg" width="112" alt="JWT Auth" />
+  <img src="./assets/stack/redis.svg" width="112" alt="Redis" />
+  <img src="./assets/stack/openapi.svg" width="112" alt="OpenAPI" />
+  <img src="./assets/stack/zod.svg" width="112" alt="Zod" />
+</p>
 
-**Databases & ORM**
+<h3>🗄️ Databases & ORM</h3>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Neon](https://img.shields.io/badge/Neon_Serverless_Postgres-00E599?style=for-the-badge&logo=neon&logoColor=black)
+<p align="center">
+  <img src="./assets/stack/mongodb.svg" width="112" alt="MongoDB" />
+  <img src="./assets/stack/postgresql.svg" width="112" alt="PostgreSQL" />
+  <img src="./assets/stack/mysql.svg" width="112" alt="MySQL" />
+  <img src="./assets/stack/prisma.svg" width="112" alt="Prisma" />
+  <img src="./assets/stack/neon.svg" width="112" alt="Neon Postgres" />
+</p>
 
-**AI & Automation**
+<h3>🤖 AI & Automation</h3>
 
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_SDK-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6366F1?style=for-the-badge)
-![Leonardo AI](https://img.shields.io/badge/Leonardo_AI-1F2937?style=for-the-badge)
-![Inngest](https://img.shields.io/badge/Inngest-000000?style=for-the-badge)
+<p align="center">
+  <img src="./assets/stack/gemini.svg" width="112" alt="Google Gemini" />
+  <img src="./assets/stack/openai.svg" width="112" alt="OpenAI SDK" />
+  <img src="./assets/stack/vercel-ai.svg" width="112" alt="Vercel AI SDK" />
+  <img src="./assets/stack/openrouter.svg" width="112" alt="OpenRouter" />
+  <img src="./assets/stack/leonardo.svg" width="112" alt="Leonardo AI" />
+  <img src="./assets/stack/inngest.svg" width="112" alt="Inngest" />
+</p>
 
-**Payments, Auth & Media**
+<h3>💳 Payments, Auth & Media</h3>
 
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-![Sanity](https://img.shields.io/badge/Sanity_CMS-F03E2F?style=for-the-badge&logo=sanity&logoColor=white)
+<p align="center">
+  <img src="./assets/stack/stripe.svg" width="112" alt="Stripe" />
+  <img src="./assets/stack/razorpay.svg" width="112" alt="Razorpay" />
+  <img src="./assets/stack/clerk.svg" width="112" alt="Clerk" />
+  <img src="./assets/stack/cloudinary.svg" width="112" alt="Cloudinary" />
+  <img src="./assets/stack/sanity.svg" width="112" alt="Sanity CMS" />
+  <img src="./assets/stack/imagekit.svg" width="112" alt="ImageKit" />
+</p>
 
-**DevOps, Testing & Tools**
+<h3>🚀 DevOps, Testing & Tools</h3>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_EC2%2FS3-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<p align="center">
+  <img src="./assets/stack/docker.svg" width="112" alt="Docker" />
+  <img src="./assets/stack/github-actions.svg" width="112" alt="GitHub Actions" />
+  <img src="./assets/stack/aws.svg" width="112" alt="AWS EC2 / S3" />
+  <img src="./assets/stack/vercel.svg" width="112" alt="Vercel" />
+  <img src="./assets/stack/render.svg" width="112" alt="Render" />
+  <img src="./assets/stack/vitest.svg" width="112" alt="Vitest" />
+  <img src="./assets/stack/postman.svg" width="112" alt="Postman" />
+  <img src="./assets/stack/git.svg" width="112" alt="Git" />
+  <img src="./assets/stack/figma.svg" width="112" alt="Figma" />
+</p>
 
 </div>
 
@@ -341,7 +352,7 @@ flowchart LR
 | 🐘 **PostgreSQL + Prisma** | Relational modelling, transactions, row locks, GIN indexes and materialised-path trees in Stashly, Planvio and Orbivo |
 | 🏗️ **Multi-tenant architecture** | Tenant isolation, per-store theming and role-based access in Orbivo |
 | ⏱️ **Durable workflows (Inngest)** | Event-driven syncs, sleep-until reminders and escalations in Planvio and WorkPilot |
-| 🤖 **AI orchestration** | Multi-provider pipelines, structured output, retries, fallbacks and plan-gated usage in Vertexa and SiteSpark |
+| 🤖 **AI orchestration** | Multi-provider pipelines, structured output, retries, fallbacks and plan-gated usage in Vertex AI and SiteSpark |
 | ☁️ **Cloud storage and serverless** | S3-compatible buckets, signed URLs, Neon serverless Postgres, Vercel serverless APIs |
 | 🔷 **TypeScript (strict mode)** | End-to-end typed apps (PostPilot, Orbivo, BiteMo) |
 | ⚛️ **Next.js 15** | Moving from React SPAs towards full-stack Next.js with Clerk and Sanity |
@@ -357,7 +368,7 @@ flowchart LR
 - 🚀 Built and shipped **3+ end-to-end MERN applications** (React frontends, Express REST APIs, MongoDB data models)
 - 🔐 Implemented **JWT authentication and role-based access control** across **2 production applications** with multi-role workflows
 - ⚡ Improved API and frontend performance through **MongoDB indexing, query restructuring, code splitting and lazy loading**
-- 🔁 Set up **CI/CD pipelines** for AWS, Vercel and Render deployments, reducing manual release steps
+- 🔁 Set up **CI/CD pipelines** for AWS, Vercel, and Render deployments, reducing manual release steps
 
 </details>
 
@@ -395,7 +406,7 @@ flowchart LR
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush-verma25&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="95%" />
+<img src="./assets/contributions.svg" alt="Contribution activity" width="100%" />
 
 </div>
 
@@ -414,6 +425,6 @@ I'm actively looking for **Full-Stack Developer** roles, especially on teams bui
 
 *⭐ If you like my projects, drop a star. It really helps!*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:0F172A&height=120&section=footer" alt="Footer" width="100%"/>
+<img src="./assets/footer.svg" alt="Let's build something great together" width="100%"/>
 
 </div>
