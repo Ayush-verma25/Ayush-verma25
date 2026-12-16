@@ -417,18 +417,11 @@ flowchart LR
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Ayush-verma25&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true">
-  <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Ayush-verma25&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;include_all_commits=true"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-verma25&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8">
-  <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush-verma25&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;langs_count=8"/>
-</picture>
+<a href="https://github.com/Ayush-verma25"><img src="https://ghchart.rshah.org/6366F1/Ayush-verma25" alt="Ayush-verma25 contribution graph" width="100%"/></a>
 
 <br/>
 
@@ -436,6 +429,12 @@ flowchart LR
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ayush-verma25&amp;theme=tokyonight&amp;hide_border=true">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Ayush-verma25&amp;theme=default&amp;hide_border=true"/>
 </picture>
+
+<br/>
+
+<img src="https://img.shields.io/github/followers/Ayush-verma25?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;color=181717&amp;label=Followers" alt="GitHub followers"/>
+<img src="https://img.shields.io/badge/Public_Repos-50-6366F1?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="50 public repositories"/>
+<img src="https://img.shields.io/badge/Live_Deployments-21-22C55E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="21 live deployments"/>
 
 </div>
 
