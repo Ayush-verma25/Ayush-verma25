@@ -16,13 +16,13 @@
 
 I am a full-stack developer who takes products from **schema and API design → React / Next.js UI → deployment**.
 
-| | |
-| :-- | :-- |
-| 🎯 **Open to** | Full-Stack, MERN, Frontend and Backend Developer roles |
-| 📍 **Based in** | Pune, Maharashtra, India |
-| 🧠 **Strongest at** | Concurrency-safe backends, background workflows, AI features |
-| 🆕 **Exploring** | Three.js, NestJS, Docker |
-| 📫 **Reach me** | [ayve012@gmail.com](mailto:ayve012@gmail.com) |
+<table>
+<tr><td><b>🎯 Open to</b></td><td>Full-Stack, MERN, Frontend and Backend Developer roles</td></tr>
+<tr><td><b>📍 Based in</b></td><td>Pune, Maharashtra, India</td></tr>
+<tr><td><b>🧠 Strongest at</b></td><td>Concurrency-safe backends, background workflows, AI features</td></tr>
+<tr><td><b>🆕 Exploring</b></td><td>Three.js, NestJS, Docker</td></tr>
+<tr><td><b>📫 Reach me</b></td><td><a href="mailto:ayve012@gmail.com">ayve012@gmail.com</a></td></tr>
+</table>
 
 <br/>
 
@@ -215,8 +215,8 @@ I am a full-stack developer who takes products from **schema and API design → 
 ## 💼 Experience
 
 ### 🚀 Freelance / Independent Full-Stack Developer · Jan 2025 – Present
-- Designed and built full-stack and AI-integrated apps on MERN, PERN and Next.js (self-directed projects)
-- Went deep on PostgreSQL, Prisma, TypeScript, Clerk, Inngest and AWS S3
+- Designed and built full-stack and AI-integrated apps on MERN, PERN, and Next.js (self-directed projects)
+- Went deep on PostgreSQL, Prisma, TypeScript, Clerk, Inngest, and AWS S3
 
 ### 🧑‍💻 MERN Stack Developer Intern · GRRAS Solutions · Feb 2024 – Dec 2024
 - Delivered **5+ end-to-end MERN apps** with React, Express REST APIs and MongoDB
